@@ -543748,7 +543748,7 @@
           "local_government_area": "Gold Coast City",
           "district": "South Coast"
         },
-        "last_updated": "2026-11-30T21:46:15.590053+10:00",
+        "last_updated": "2026-12-01T01:43:59.712573+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -543802,7 +543802,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "",
+        "description": "CRASH Truck, Car BREWARRINA Kamilaroi Highway between Brewarrina  and Bourke",
         "advice": null,
         "information": null,
         "road_summary": {
@@ -543812,7 +543812,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-01T01:30:40.423978+10:00",
+        "last_updated": "2026-12-01T01:48:39.742722+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -543947,7 +543947,7 @@
       }
     }
   ],
-  "published": "2026-12-01T01:30:49.3690596+10:00",
+  "published": "2026-12-01T01:48:42.6708439+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
