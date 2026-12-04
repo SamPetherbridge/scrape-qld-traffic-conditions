@@ -468547,8 +468547,8 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Closures",
-          "impact_subtype": "Road closed to all traffic",
+          "impact_type": "Lanes affected",
+          "impact_subtype": "Lane or lanes reduced",
           "delay": "Delays expected"
         },
         "duration": {
@@ -468557,9 +468557,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "High",
+        "event_priority": "Medium",
         "description": "East of Bull Creek Road",
-        "advice": "Changed traffic conditions",
+        "advice": "Traffic control on scene",
         "information": null,
         "road_summary": {
           "road_name": "Gore Highway",
@@ -468568,7 +468568,7 @@
           "local_government_area": "Toowoomba Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-05T07:10:21.449128+10:00",
+        "last_updated": "2026-12-05T07:33:05.915779+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -469023,7 +469023,7 @@
       }
     }
   ],
-  "published": "2026-12-05T07:21:31.9424522+10:00",
+  "published": "2026-12-05T07:33:08.1739114+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
