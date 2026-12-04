@@ -12184,7 +12184,7 @@
           "local_government_area": "Carpentaria Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-04T17:19:40.10059+10:00",
+        "last_updated": "2026-12-05T05:19:39.554828+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -167618,7 +167618,7 @@
           "local_government_area": "Barcaldine Regional / Flinders Shire",
           "district": "Central West / North West"
         },
-        "last_updated": "2026-12-04T17:19:41.6616+10:00",
+        "last_updated": "2026-12-05T05:19:40.377861+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -181180,7 +181180,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-04T17:20:10.906496+10:00",
+        "last_updated": "2026-12-05T05:20:09.562729+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -184562,7 +184562,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-04T17:19:35.049993+10:00",
+        "last_updated": "2026-12-05T05:19:34.621026+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -274938,7 +274938,7 @@
           "local_government_area": "Richmond Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-04T17:19:30.321963+10:00",
+        "last_updated": "2026-12-05T05:19:29.976534+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -340733,7 +340733,7 @@
           "local_government_area": "Cloncurry Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-04T17:19:31.834071+10:00",
+        "last_updated": "2026-12-05T05:19:30.585479+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468632,7 +468632,7 @@
           "local_government_area": "Logan City",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-05T03:39:44.876316+10:00",
+        "last_updated": "2026-12-05T05:24:42.222942+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468952,7 +468952,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-05T04:53:40.224218+10:00",
+        "last_updated": "2026-12-05T05:24:25.025326+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -469023,7 +469023,7 @@
       }
     }
   ],
-  "published": "2026-12-05T05:18:26.392439+10:00",
+  "published": "2026-12-05T05:24:45.1054892+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
