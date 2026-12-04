@@ -468568,7 +468568,7 @@
           "local_government_area": "Toowoomba Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-05T04:02:00.052852+10:00",
+        "last_updated": "2026-12-05T05:04:05.416384+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468696,7 +468696,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-05T04:09:36.240268+10:00",
+        "last_updated": "2026-12-05T05:09:39.395989+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468760,7 +468760,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-05T04:09:36.98161+10:00",
+        "last_updated": "2026-12-05T05:09:39.418668+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468801,7 +468801,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "Northbound",
+          "direction": "Both directions",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -468824,7 +468824,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-05T04:09:32.375631+10:00",
+        "last_updated": "2026-12-05T05:09:39.824924+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468888,7 +468888,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-05T04:18:27.712494+10:00",
+        "last_updated": "2026-12-05T05:09:40.007577+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -468959,7 +468959,7 @@
       }
     }
   ],
-  "published": "2026-12-05T05:00:01.1209631+10:00",
+  "published": "2026-12-05T05:09:48.76026+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
