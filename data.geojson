@@ -422701,9 +422701,9 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Closures",
-          "impact_subtype": "Road closed to all traffic",
-          "delay": null
+          "impact_type": "Lanes affected",
+          "impact_subtype": "All lanes affected",
+          "delay": "Delays expected"
         },
         "duration": {
           "start": "2026-11-27T07:17:00+10:00",
@@ -422722,7 +422722,7 @@
           "local_government_area": "Quilpie Shire",
           "district": "South West"
         },
-        "last_updated": "2026-12-06T07:34:22.382151+10:00",
+        "last_updated": "2026-12-06T07:47:37.625005+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -467531,7 +467531,7 @@
       }
     }
   ],
-  "published": "2026-12-06T07:40:10.3341799+10:00",
+  "published": "2026-12-06T07:47:41.4944517+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
