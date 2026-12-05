@@ -467408,9 +467408,9 @@
         "event_due_to": null,
         "impact": {
           "direction": "Northbound",
-          "towards": "Nudgee",
-          "impact_type": "N/A",
-          "impact_subtype": null,
+          "towards": "Carindale",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "Left lane blocked",
           "delay": "No delays expected"
         },
         "duration": {
@@ -467419,9 +467419,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
-        "description": null,
-        "advice": "Proceed with caution",
+        "event_priority": "High",
+        "description": "after Mount Gravatt Capalaba Rosd on-ramp",
+        "advice": "Reduced speed limit (40km/h)",
         "information": null,
         "road_summary": {
           "road_name": "Gateway Motorway",
@@ -467430,7 +467430,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-06T06:16:46.441023+10:00",
+        "last_updated": "2026-12-06T06:25:05.936225+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -467501,7 +467501,7 @@
       }
     }
   ],
-  "published": "2026-12-06T06:18:05.3918826+10:00",
+  "published": "2026-12-06T06:25:08.5235539+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
