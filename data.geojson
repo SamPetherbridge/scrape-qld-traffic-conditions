@@ -448086,60 +448086,6 @@
         "coordinates": [
           [
             [
-              153.0322314,
-              -27.4532954
-            ],
-            [
-              153.03237,
-              -27.45316
-            ],
-            [
-              153.0325,
-              -27.45306
-            ],
-            [
-              153.0326066,
-              -27.4529562
-            ]
-          ],
-          [
-            [
-              153.0321367,
-              -27.4524524
-            ],
-            [
-              153.03239,
-              -27.45265
-            ],
-            [
-              153.03253,
-              -27.45276
-            ],
-            [
-              153.0326,
-              -27.45283
-            ],
-            [
-              153.0326172,
-              -27.4528539
-            ]
-          ],
-          [
-            [
-              153.0326863,
-              -27.4528811
-            ],
-            [
-              153.0328,
-              -27.45277
-            ],
-            [
-              153.0333917,
-              -27.452133
-            ]
-          ],
-          [
-            [
               153.0326806,
               -27.4529871
             ],
@@ -448170,6 +448116,60 @@
             [
               153.0336211,
               -27.453845
+            ]
+          ],
+          [
+            [
+              153.0321367,
+              -27.4524524
+            ],
+            [
+              153.03239,
+              -27.45265
+            ],
+            [
+              153.03253,
+              -27.45276
+            ],
+            [
+              153.0326,
+              -27.45283
+            ],
+            [
+              153.0326172,
+              -27.4528539
+            ]
+          ],
+          [
+            [
+              153.0322314,
+              -27.4532954
+            ],
+            [
+              153.03237,
+              -27.45316
+            ],
+            [
+              153.0325,
+              -27.45306
+            ],
+            [
+              153.0326066,
+              -27.4529562
+            ]
+          ],
+          [
+            [
+              153.0326863,
+              -27.4528811
+            ],
+            [
+              153.0328,
+              -27.45277
+            ],
+            [
+              153.0333917,
+              -27.452133
             ]
           ]
         ]
@@ -448822,6 +448822,60 @@
         "coordinates": [
           [
             [
+              150.4616816,
+              -27.2730594
+            ],
+            [
+              150.46143,
+              -27.27288
+            ],
+            [
+              150.46115,
+              -27.2727
+            ],
+            [
+              150.46081,
+              -27.27252
+            ],
+            [
+              150.46052,
+              -27.27234
+            ],
+            [
+              150.4604,
+              -27.27226
+            ],
+            [
+              150.46029,
+              -27.27218
+            ],
+            [
+              150.46018,
+              -27.27207
+            ],
+            [
+              150.46,
+              -27.27187
+            ],
+            [
+              150.45991,
+              -27.27176
+            ],
+            [
+              150.45966,
+              -27.27145
+            ],
+            [
+              150.45965,
+              -27.27143
+            ],
+            [
+              150.4594326,
+              -27.2711291
+            ]
+          ],
+          [
+            [
               150.4594326,
               -27.2711291
             ],
@@ -448988,60 +449042,6 @@
             [
               150.4633544,
               -27.2689966
-            ]
-          ],
-          [
-            [
-              150.4616816,
-              -27.2730594
-            ],
-            [
-              150.46143,
-              -27.27288
-            ],
-            [
-              150.46115,
-              -27.2727
-            ],
-            [
-              150.46081,
-              -27.27252
-            ],
-            [
-              150.46052,
-              -27.27234
-            ],
-            [
-              150.4604,
-              -27.27226
-            ],
-            [
-              150.46029,
-              -27.27218
-            ],
-            [
-              150.46018,
-              -27.27207
-            ],
-            [
-              150.46,
-              -27.27187
-            ],
-            [
-              150.45991,
-              -27.27176
-            ],
-            [
-              150.45966,
-              -27.27145
-            ],
-            [
-              150.45965,
-              -27.27143
-            ],
-            [
-              150.4594326,
-              -27.2711291
             ]
           ]
         ]
@@ -472011,70 +472011,6 @@
         },
         "coordinates": [
           [
-            153.3372591,
-            -27.9398865
-          ]
-        ]
-      },
-      "properties": {
-        "id": 846785,
-        "area_alert": false,
-        "status": "Published",
-        "published": null,
-        "source": {
-          "source_name": "EPS",
-          "source_id": null,
-          "account": null,
-          "provided_by": "Department of Transport and Main Roads",
-          "provided_by_url": "https://qldtraffic.qld.gov.au"
-        },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/846785",
-        "image": null,
-        "event_type": "Hazard",
-        "event_subtype": "Stationary vehicle",
-        "event_due_to": null,
-        "impact": {
-          "direction": "Southbound",
-          "towards": "Nerang",
-          "impact_type": "No blockage",
-          "impact_subtype": null,
-          "delay": "No delays expected"
-        },
-        "duration": {
-          "start": "2026-12-05T13:06:00+10:00",
-          "end": null,
-          "active_days": null,
-          "recurrences": null
-        },
-        "event_priority": "Low",
-        "description": "Between Exit 62 to 66",
-        "advice": "Proceed with caution",
-        "information": null,
-        "road_summary": {
-          "road_name": "Pacific Motorway",
-          "locality": "Gaven",
-          "postcode": "4211",
-          "local_government_area": "Gold Coast City",
-          "district": "South Coast"
-        },
-        "last_updated": "2026-12-05T14:33:22.690816+10:00",
-        "next_inspection": null,
-        "web_link": null,
-        "alert_message": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "MultiPoint",
-        "crs": {
-          "type": "name",
-          "properties": {
-            "name": "EPSG:7844"
-          }
-        },
-        "coordinates": [
-          [
             147.299838207,
             -35.162582969
           ]
@@ -472588,9 +472524,73 @@
         "web_link": null,
         "alert_message": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            153.3524314,
+            -28.0357273
+          ]
+        ]
+      },
+      "properties": {
+        "id": 846810,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "EPS",
+          "source_id": null,
+          "account": null,
+          "provided_by": "Department of Transport and Main Roads",
+          "provided_by_url": "https://qldtraffic.qld.gov.au"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/846810",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Stationary vehicle",
+        "event_due_to": null,
+        "impact": {
+          "direction": "Southbound",
+          "towards": "Merrimac",
+          "impact_type": "No blockage",
+          "impact_subtype": null,
+          "delay": null
+        },
+        "duration": {
+          "start": "2026-12-05T15:51:00+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Low",
+        "description": "Adjacent to Exit 75 On Ramp",
+        "advice": "Proceed with caution",
+        "information": null,
+        "road_summary": {
+          "road_name": "Pacific Highway",
+          "locality": "Worongary",
+          "postcode": "4213",
+          "local_government_area": "Gold Coast City",
+          "district": "South Coast"
+        },
+        "last_updated": "2026-12-05T15:52:26.0819+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
     }
   ],
-  "published": "2026-12-05T15:48:24.0451342+10:00",
+  "published": "2026-12-05T15:53:07.6891961+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
