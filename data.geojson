@@ -3781,7 +3781,7 @@
           "local_government_area": "Mareeba Shire",
           "district": "Far North"
         },
-        "last_updated": "2026-12-06T13:40:24.266354+10:00",
+        "last_updated": "2026-12-06T17:40:24.021809+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -267576,7 +267576,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-06T13:40:25.016445+10:00",
+        "last_updated": "2026-12-06T17:40:24.717232+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -444002,7 +444002,7 @@
           "local_government_area": "Flinders Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-06T13:40:23.578926+10:00",
+        "last_updated": "2026-12-06T17:40:22.985898+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -467586,7 +467586,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-06T17:24:43.562262+10:00",
+        "last_updated": "2026-12-06T17:42:27.247309+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -467849,7 +467849,7 @@
       }
     }
   ],
-  "published": "2026-12-06T17:39:25.3954245+10:00",
+  "published": "2026-12-06T17:42:28.9035835+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
