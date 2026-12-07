@@ -409695,7 +409695,7 @@
           "local_government_area": "Quilpie Shire",
           "district": "South West"
         },
-        "last_updated": "2026-12-07T15:16:41.861025+10:00",
+        "last_updated": "2026-12-08T03:16:40.411576+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -458706,9 +458706,9 @@
         "impact": {
           "direction": "Westbound",
           "towards": "Ipswich ",
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
-          "delay": "No delays expected"
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "All lanes blocked",
+          "delay": "Delays expected"
         },
         "duration": {
           "start": "2026-12-08T03:14:00+10:00",
@@ -458716,9 +458716,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
-        "description": "Before River Road overpass ",
-        "advice": "Emergency services are on scene/en-route",
+        "event_priority": "High",
+        "description": "Before River Road overpass  Traffic diverting via River Road ",
+        "advice": "Avoid the area",
         "information": null,
         "road_summary": {
           "road_name": "Warrego Highway",
@@ -458727,14 +458727,14 @@
           "local_government_area": "Ipswich City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-08T03:15:24.410501+10:00",
+        "last_updated": "2026-12-08T03:31:29.174126+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-08T03:15:26.1019172+10:00",
+  "published": "2026-12-08T03:31:31.3703404+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
