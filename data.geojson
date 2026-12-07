@@ -458656,8 +458656,8 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "All lanes blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -458666,9 +458666,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
-        "description": "Between Inala Ave Abs Sherbooke Rd ",
-        "advice": "Emergency services are on scene/en-route",
+        "event_priority": "High",
+        "description": "Between Inala Ave and  Sherbooke Rd ",
+        "advice": "Use alternative route",
         "information": null,
         "road_summary": {
           "road_name": "King Avenue",
@@ -458677,7 +458677,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-07T21:31:33.376398+10:00",
+        "last_updated": "2026-12-08T00:01:56.714641+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -459646,7 +459646,7 @@
       }
     }
   ],
-  "published": "2026-12-07T23:42:06.7713817+10:00",
+  "published": "2026-12-08T00:01:58.7539292+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
