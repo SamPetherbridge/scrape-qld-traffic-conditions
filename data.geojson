@@ -464816,10 +464816,10 @@
         "event_subtype": "Single vehicle",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
-          "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "direction": "Northbound",
+          "towards": "Augathella",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": null
         },
         "duration": {
@@ -464829,8 +464829,8 @@
           "recurrences": null
         },
         "event_priority": "Medium",
-        "description": "Approximately 5km north of the intersection with the Warrego Highway",
-        "advice": "Proceed with caution",
+        "description": "Approximately 4km north of the intersection with the Warrego Highway",
+        "advice": "Traffic control on scene",
         "information": null,
         "road_summary": {
           "road_name": "Landsborough Highway",
@@ -464839,7 +464839,7 @@
           "local_government_area": "Murweh Shire",
           "district": "South West"
         },
-        "last_updated": "2026-12-09T00:21:22.595413+10:00",
+        "last_updated": "2026-12-09T01:22:35.518672+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -464910,7 +464910,7 @@
       }
     }
   ],
-  "published": "2026-12-09T01:05:42.0557569+10:00",
+  "published": "2026-12-09T01:22:37.464321+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
