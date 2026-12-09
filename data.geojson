@@ -91417,7 +91417,7 @@
         },
         "duration": {
           "start": "2026-09-14T11:45:00+10:00",
-          "end": "2026-12-18T11:45:00+10:00",
+          "end": "2027-01-22T11:45:00+10:00",
           "active_days": null,
           "recurrences": null
         },
@@ -91432,8 +91432,8 @@
           "local_government_area": "Western Downs Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-11-30T10:56:04.234255+10:00",
-        "next_inspection": "2027-04-01T10:55:00+10:00",
+        "last_updated": "2026-12-09T13:56:05.35505+10:00",
+        "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
@@ -471366,7 +471366,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-09T13:48:34.423819+10:00",
+        "last_updated": "2026-12-09T13:54:29.996797+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -472315,7 +472315,7 @@
       }
     }
   ],
-  "published": "2026-12-09T13:52:34.2912614+10:00",
+  "published": "2026-12-09T13:56:07.2114284+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
