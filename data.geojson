@@ -12120,7 +12120,7 @@
           "local_government_area": "Carpentaria Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:37.456593+10:00",
+        "last_updated": "2026-12-11T06:43:05.146237+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -160373,7 +160373,7 @@
           "local_government_area": "Barcaldine Regional / Flinders Shire",
           "district": "Central West / North West"
         },
-        "last_updated": "2026-12-11T06:04:37.010173+10:00",
+        "last_updated": "2026-12-11T06:43:00.727592+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -173935,7 +173935,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:35.713401+10:00",
+        "last_updated": "2026-12-11T06:42:58.446455+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -177317,7 +177317,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:36.098779+10:00",
+        "last_updated": "2026-12-11T06:42:59.246782+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -263927,7 +263927,7 @@
           "local_government_area": "Richmond Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:36.417576+10:00",
+        "last_updated": "2026-12-11T06:42:59.902948+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -320284,7 +320284,7 @@
           "local_government_area": "Cloncurry Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:40.868942+10:00",
+        "last_updated": "2026-12-11T06:43:05.954391+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -409039,7 +409039,7 @@
           "local_government_area": "Flinders Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T06:04:41.593243+10:00",
+        "last_updated": "2026-12-11T06:43:06.777271+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -422026,7 +422026,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-10T20:48:44.960584+10:00",
+        "last_updated": "2026-12-11T06:48:26.104126+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -430386,7 +430386,7 @@
           "local_government_area": "Ipswich City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-10T06:30:06.447806+10:00",
+        "last_updated": "2026-12-11T06:45:06.671501+10:00",
         "next_inspection": null,
         "web_link": "",
         "alert_message": null
@@ -442959,7 +442959,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
+          "direction": "Westbound",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -442982,7 +442982,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-11T06:27:31.8962+10:00",
+        "last_updated": "2026-12-11T06:45:39.902323+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -443117,7 +443117,7 @@
       }
     }
   ],
-  "published": "2026-12-11T06:41:33.0834152+10:00",
+  "published": "2026-12-11T06:48:27.7613539+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
