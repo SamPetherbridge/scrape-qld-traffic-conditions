@@ -408908,7 +408908,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-12T12:28:59.242861+10:00",
+        "last_updated": "2026-12-12T12:36:45.345884+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -410575,8 +410575,8 @@
         "impact": {
           "direction": "Southbound",
           "towards": "Gold Coast",
-          "impact_type": "No blockage",
-          "impact_subtype": null,
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "Left lane blocked",
           "delay": "No delays expected"
         },
         "duration": {
@@ -410585,9 +410585,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
-        "description": "In the left shoulder, at Exit 19",
-        "advice": "Reduced speed limit (60km/h)",
+        "event_priority": "Medium",
+        "description": "In the left lane, at Exit 19",
+        "advice": "Reduced speed limit (40km/h)",
         "information": null,
         "road_summary": {
           "road_name": "Pacific Highway",
@@ -410596,7 +410596,7 @@
           "local_government_area": "Logan City",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-12T12:13:18.31378+10:00",
+        "last_updated": "2026-12-12T12:37:27.483339+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -410731,7 +410731,7 @@
       }
     }
   ],
-  "published": "2026-12-12T12:33:41.822665+10:00",
+  "published": "2026-12-12T12:37:29.1173978+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
