@@ -405579,7 +405579,7 @@
           "direction": "Eastbound",
           "towards": "Ipswich",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "Two lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": null
         },
         "duration": {
@@ -405599,7 +405599,7 @@
           "local_government_area": "Lockyer Valley Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-13T01:04:38.118731+10:00",
+        "last_updated": "2026-12-13T02:29:05.218407+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405727,7 +405727,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-13T02:27:39.804946+10:00",
+        "last_updated": "2026-12-13T02:33:26.444424+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405798,7 +405798,7 @@
       }
     }
   ],
-  "published": "2026-12-13T02:27:43.2877424+10:00",
+  "published": "2026-12-13T02:33:28.0858568+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
