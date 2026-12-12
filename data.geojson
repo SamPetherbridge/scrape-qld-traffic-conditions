@@ -408019,7 +408019,7 @@
         },
         "event_priority": "Low",
         "description": "just prior to Uhlmann Road exit 146",
-        "advice": "Proceed with caution",
+        "advice": "Reduced speed limit (60km/h)",
         "information": null,
         "road_summary": {
           "road_name": "Bruce Highway",
@@ -408028,7 +408028,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-12T15:47:28.610405+10:00",
+        "last_updated": "2026-12-12T15:55:21.685566+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -408099,7 +408099,7 @@
       }
     }
   ],
-  "published": "2026-12-12T15:48:42.1635037+10:00",
+  "published": "2026-12-12T15:55:23.1763516+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
