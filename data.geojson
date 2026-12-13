@@ -293179,7 +293179,7 @@
           "local_government_area": "South Burnett Regional",
           "district": "Wide Bay/Burnett"
         },
-        "last_updated": "2026-12-14T01:39:18.803249+10:00",
+        "last_updated": "2026-12-14T05:39:17.24698+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -391035,7 +391035,7 @@
           "local_government_area": "Western Downs Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-14T01:41:40.761855+10:00",
+        "last_updated": "2026-12-14T05:41:39.220016+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -402467,7 +402467,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
+          "direction": "Southbound",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -402490,7 +402490,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-14T05:21:40.345661+10:00",
+        "last_updated": "2026-12-14T05:45:40.409431+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403823,7 +403823,7 @@
       }
     }
   ],
-  "published": "2026-12-14T05:38:18.8961263+10:00",
+  "published": "2026-12-14T05:45:42.8161259+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
