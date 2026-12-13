@@ -405225,7 +405225,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-13T15:39:26.639846+10:00",
+        "last_updated": "2026-12-13T15:51:26.808341+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405266,7 +405266,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
+          "direction": "Southbound",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -405289,7 +405289,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-13T15:36:24.502563+10:00",
+        "last_updated": "2026-12-13T15:51:24.021046+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405481,14 +405481,14 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-13T15:48:29.951746+10:00",
+        "last_updated": "2026-12-13T15:51:32.461999+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-13T15:48:31.4445701+10:00",
+  "published": "2026-12-13T15:51:34.253201+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
