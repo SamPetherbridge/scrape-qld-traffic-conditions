@@ -6857,7 +6857,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:45:53.47297+10:00",
+        "last_updated": "2026-12-13T15:45:53.040943+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -21411,7 +21411,7 @@
           "local_government_area": "Townsville City",
           "district": "Northern"
         },
-        "last_updated": "2026-12-11T15:44:53.110032+10:00",
+        "last_updated": "2026-12-13T15:44:53.35639+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -36366,7 +36366,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:46:04.554672+10:00",
+        "last_updated": "2026-12-13T15:46:03.699234+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -37988,7 +37988,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:46:05.139461+10:00",
+        "last_updated": "2026-12-13T15:46:04.883454+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -39126,7 +39126,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:45:54.088234+10:00",
+        "last_updated": "2026-12-13T15:45:53.999387+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -41698,7 +41698,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:46:03.940616+10:00",
+        "last_updated": "2026-12-13T15:46:02.690675+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -46998,7 +46998,7 @@
           "local_government_area": "Burke Shire / Carpentaria Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:45:54.592839+10:00",
+        "last_updated": "2026-12-13T15:45:53.461289+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -51450,7 +51450,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:46:30.292395+10:00",
+        "last_updated": "2026-12-13T15:46:29.863229+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -63692,7 +63692,7 @@
           "local_government_area": "Mckinlay Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-11T15:45:55.07223+10:00",
+        "last_updated": "2026-12-13T15:45:54.966234+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405243,70 +405243,6 @@
         },
         "coordinates": [
           [
-            150.861259107,
-            -34.374606971
-          ]
-        ]
-      },
-      "properties": {
-        "id": 848566,
-        "area_alert": false,
-        "status": "Published",
-        "published": null,
-        "source": {
-          "source_name": "TfNSW",
-          "source_id": "297809",
-          "account": null,
-          "provided_by": "Transport for NSW",
-          "provided_by_url": "http://www.livetraffic.com"
-        },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/848566",
-        "image": null,
-        "event_type": "Hazard",
-        "event_subtype": "Adverse driving conditions",
-        "event_due_to": null,
-        "impact": {
-          "direction": "Northbound",
-          "towards": "",
-          "impact_type": "N/A",
-          "impact_subtype": null,
-          "delay": null
-        },
-        "duration": {
-          "start": "2026-12-13T15:29:07+10:00",
-          "end": null,
-          "active_days": null,
-          "recurrences": null
-        },
-        "event_priority": "Low",
-        "description": "",
-        "advice": null,
-        "information": null,
-        "road_summary": {
-          "road_name": "Princes Motorway",
-          "locality": "Cataract",
-          "postcode": "2560",
-          "local_government_area": "Nsw",
-          "district": "NSW"
-        },
-        "last_updated": "2026-12-13T15:33:26.455489+10:00",
-        "next_inspection": null,
-        "web_link": null,
-        "alert_message": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "MultiPoint",
-        "crs": {
-          "type": "name",
-          "properties": {
-            "name": "EPSG:7844"
-          }
-        },
-        "coordinates": [
-          [
             150.957468938,
             -33.83976018
           ]
@@ -405486,9 +405422,73 @@
         "web_link": null,
         "alert_message": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            151.069218195,
+            -33.943734092
+          ]
+        ]
+      },
+      "properties": {
+        "id": 848570,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "TfNSW",
+          "source_id": "297812",
+          "account": null,
+          "provided_by": "Transport for NSW",
+          "provided_by_url": "http://www.livetraffic.com"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/848570",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Adverse driving conditions",
+        "event_due_to": null,
+        "impact": {
+          "direction": "Westbound",
+          "towards": "",
+          "impact_type": "N/A",
+          "impact_subtype": null,
+          "delay": null
+        },
+        "duration": {
+          "start": "2026-12-13T15:47:08+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Low",
+        "description": "",
+        "advice": null,
+        "information": null,
+        "road_summary": {
+          "road_name": "Windarra Street",
+          "locality": "Narwee",
+          "postcode": "2209",
+          "local_government_area": "Nsw",
+          "district": "NSW"
+        },
+        "last_updated": "2026-12-13T15:48:29.951746+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
     }
   ],
-  "published": "2026-12-13T15:39:31.348923+10:00",
+  "published": "2026-12-13T15:48:31.4445701+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
