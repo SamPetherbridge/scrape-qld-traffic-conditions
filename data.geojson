@@ -409916,8 +409916,8 @@
           "direction": "Northbound",
           "towards": "Regents Park",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "All lanes blocked",
-          "delay": "Delays expected"
+          "impact_subtype": "Left lane blocked",
+          "delay": "No delays expected"
         },
         "duration": {
           "start": "2026-12-14T19:17:00+10:00",
@@ -409925,9 +409925,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "High",
+        "event_priority": "Medium",
         "description": "Stoney Camp Road",
-        "advice": "Diversions are in place",
+        "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
           "road_name": "Mount Lindesay Highway",
@@ -409936,7 +409936,7 @@
           "local_government_area": "Logan City",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-14T20:52:16.42254+10:00",
+        "last_updated": "2026-12-14T21:30:52.584579+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -410000,7 +410000,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-14T21:09:34.46724+10:00",
+        "last_updated": "2026-12-14T21:30:39.951287+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -410199,7 +410199,7 @@
       }
     }
   ],
-  "published": "2026-12-14T21:27:56.1230523+10:00",
+  "published": "2026-12-14T21:30:54.4234454+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
