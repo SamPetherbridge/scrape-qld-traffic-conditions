@@ -406538,7 +406538,7 @@
         "id": 848906,
         "area_alert": false,
         "status": "Published",
-        "published": "2026-12-15T08:30:00+10:00",
+        "published": "2026-12-15T11:30:00+10:00",
         "source": {
           "source_name": "Asignit",
           "source_id": "41__43822A94-BCFA-42E5-84A9-C0AB96687C44",
@@ -406559,7 +406559,7 @@
           "delay": ""
         },
         "duration": {
-          "start": "2026-12-15T08:30:00+10:00",
+          "start": "2026-12-15T11:30:00+10:00",
           "end": "2026-12-22T06:56:11+10:00",
           "active_days": null,
           "recurrences": null
@@ -406575,7 +406575,7 @@
           "local_government_area": "Ipswich City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-15T12:30:04.283248+10:00",
+        "last_updated": "2026-12-15T12:45:03.971994+10:00",
         "next_inspection": null,
         "web_link": "",
         "alert_message": null
@@ -408910,7 +408910,7 @@
       }
     }
   ],
-  "published": "2026-12-15T12:36:02.9777878+10:00",
+  "published": "2026-12-15T12:45:06.0309565+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
