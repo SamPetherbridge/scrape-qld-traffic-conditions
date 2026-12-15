@@ -370158,7 +370158,7 @@
         "url": "https://api.qldtraffic.qld.gov.au/v2/events/847810",
         "image": null,
         "event_type": "Flooding",
-        "event_subtype": "Flash flooding",
+        "event_subtype": "Long-term flooding",
         "event_due_to": "Heavy rain",
         "impact": {
           "direction": "Both directions",
@@ -370184,7 +370184,7 @@
           "local_government_area": "Western Downs Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-16T07:24:12.848144+10:00",
+        "last_updated": "2026-12-16T08:48:54.39808+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -406075,7 +406075,7 @@
       }
     }
   ],
-  "published": "2026-12-16T08:45:10.9688576+10:00",
+  "published": "2026-12-16T08:48:56.1098763+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
