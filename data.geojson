@@ -396383,7 +396383,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-16T05:04:44.513708+10:00",
+        "last_updated": "2026-12-16T08:29:15.623921+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -405567,70 +405567,6 @@
     {
       "type": "Feature",
       "geometry": {
-        "type": "MultiPoint",
-        "crs": {
-          "type": "name",
-          "properties": {
-            "name": "EPSG:7844"
-          }
-        },
-        "coordinates": [
-          [
-            151.102866946,
-            -33.764742025
-          ]
-        ]
-      },
-      "properties": {
-        "id": 849192,
-        "area_alert": false,
-        "status": "Published",
-        "published": null,
-        "source": {
-          "source_name": "TfNSW",
-          "source_id": "298092",
-          "account": null,
-          "provided_by": "Transport for NSW",
-          "provided_by_url": "http://www.livetraffic.com"
-        },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/849192",
-        "image": null,
-        "event_type": "Hazard",
-        "event_subtype": "Adverse driving conditions",
-        "event_due_to": null,
-        "impact": {
-          "direction": "Westbound",
-          "towards": "",
-          "impact_type": "N/A",
-          "impact_subtype": null,
-          "delay": null
-        },
-        "duration": {
-          "start": "2026-12-16T08:01:34+10:00",
-          "end": null,
-          "active_days": null,
-          "recurrences": null
-        },
-        "event_priority": "Low",
-        "description": "",
-        "advice": null,
-        "information": null,
-        "road_summary": {
-          "road_name": "Crimea Road",
-          "locality": "Marsfield",
-          "postcode": "2122",
-          "local_government_area": "Nsw",
-          "district": "NSW"
-        },
-        "last_updated": "2026-12-16T08:03:34.285888+10:00",
-        "next_inspection": null,
-        "web_link": null,
-        "alert_message": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
         "type": "MultiLineString",
         "crs": {
           "type": "name",
@@ -405639,6 +405575,32 @@
           }
         },
         "coordinates": [
+          [
+            [
+              153.0862674,
+              -27.4356898
+            ],
+            [
+              153.08622,
+              -27.43584
+            ],
+            [
+              153.08594,
+              -27.43575
+            ],
+            [
+              153.08571,
+              -27.43568
+            ],
+            [
+              153.08549,
+              -27.4356
+            ],
+            [
+              153.0853669,
+              -27.4355718
+            ]
+          ],
           [
             [
               153.0892745,
@@ -405691,28 +405653,32 @@
           ],
           [
             [
-              153.0862674,
-              -27.4356898
+              153.0855346,
+              -27.4352815
             ],
             [
-              153.08622,
-              -27.43584
+              153.08564,
+              -27.43536
             ],
             [
-              153.08594,
-              -27.43575
+              153.08575,
+              -27.43544
             ],
             [
-              153.08571,
-              -27.43568
+              153.08585,
+              -27.4355
             ],
             [
-              153.08549,
+              153.08605,
               -27.4356
             ],
             [
-              153.0853669,
-              -27.4355718
+              153.08621,
+              -27.43567
+            ],
+            [
+              153.0862674,
+              -27.4356898
             ]
           ],
           [
@@ -405801,36 +405767,6 @@
             [
               153.0855343,
               -27.4352813
-            ]
-          ],
-          [
-            [
-              153.0855346,
-              -27.4352815
-            ],
-            [
-              153.08564,
-              -27.43536
-            ],
-            [
-              153.08575,
-              -27.43544
-            ],
-            [
-              153.08585,
-              -27.4355
-            ],
-            [
-              153.08605,
-              -27.4356
-            ],
-            [
-              153.08621,
-              -27.43567
-            ],
-            [
-              153.0862674,
-              -27.4356898
             ]
           ]
         ]
@@ -405945,9 +405881,73 @@
         "web_link": null,
         "alert_message": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            151.144448498,
+            -33.942067916
+          ]
+        ]
+      },
+      "properties": {
+        "id": 849195,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "TfNSW",
+          "source_id": "298093",
+          "account": null,
+          "provided_by": "Transport for NSW",
+          "provided_by_url": "http://www.livetraffic.com"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/849195",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Adverse driving conditions",
+        "event_due_to": null,
+        "impact": {
+          "direction": "Northbound",
+          "towards": "",
+          "impact_type": "N/A",
+          "impact_subtype": null,
+          "delay": null
+        },
+        "duration": {
+          "start": "2026-12-16T08:29:17+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Low",
+        "description": "",
+        "advice": null,
+        "information": null,
+        "road_summary": {
+          "road_name": "A36",
+          "locality": "Arncliffe",
+          "postcode": "2205",
+          "local_government_area": "Nsw",
+          "district": "NSW"
+        },
+        "last_updated": "2026-12-16T08:30:34.763526+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
     }
   ],
-  "published": "2026-12-16T08:21:27.5969843+10:00",
+  "published": "2026-12-16T08:30:36.4337882+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
