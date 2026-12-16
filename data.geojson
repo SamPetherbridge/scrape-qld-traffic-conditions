@@ -3781,7 +3781,7 @@
           "local_government_area": "Mareeba Shire",
           "district": "Far North"
         },
-        "last_updated": "2026-12-16T17:31:30.395043+10:00",
+        "last_updated": "2026-12-16T21:31:30.072071+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -374276,7 +374276,7 @@
           "local_government_area": "Mareeba Shire",
           "district": "Far North"
         },
-        "last_updated": "2026-12-16T17:31:18.321764+10:00",
+        "last_updated": "2026-12-16T21:31:17.745187+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -401982,7 +401982,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-16T20:39:29.767348+10:00",
+        "last_updated": "2026-12-16T21:39:39.837026+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -402116,7 +402116,7 @@
           "local_government_area": "Tablelands Regional",
           "district": "Far North"
         },
-        "last_updated": "2026-12-16T17:30:05.547667+10:00",
+        "last_updated": "2026-12-16T21:30:05.20815+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403206,7 +403206,7 @@
           "local_government_area": "Cook Shire",
           "district": "Far North"
         },
-        "last_updated": "2026-12-16T17:39:33.615393+10:00",
+        "last_updated": "2026-12-16T21:37:59.689327+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403458,7 +403458,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-16T20:39:32.879231+10:00",
+        "last_updated": "2026-12-16T21:39:39.662085+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403586,7 +403586,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-16T21:18:49.959751+10:00",
+        "last_updated": "2026-12-16T21:39:43.9094+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403704,7 +403704,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "Near Ivory Street ",
+        "description": "Near Ivory Street, consider avoiding the area, delays are being experienced.",
         "advice": "Use alternative route",
         "information": null,
         "road_summary": {
@@ -403714,7 +403714,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-16T21:21:31.983468+10:00",
+        "last_updated": "2026-12-16T21:36:13.865434+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -403785,7 +403785,7 @@
       }
     }
   ],
-  "published": "2026-12-16T21:30:04.1746412+10:00",
+  "published": "2026-12-16T21:39:46.4830008+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
