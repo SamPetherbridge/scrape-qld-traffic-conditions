@@ -41946,7 +41946,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-15T14:06:24.525176+10:00",
+        "last_updated": "2026-12-17T09:57:23.733805+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -92949,7 +92949,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-17T09:39:43.467521+10:00",
+        "last_updated": "2026-12-17T09:54:39.660245+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -306803,7 +306803,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-17T09:39:43.77119+10:00",
+        "last_updated": "2026-12-17T09:57:23.717024+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -307187,7 +307187,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-17T09:39:30.362672+10:00",
+        "last_updated": "2026-12-17T09:57:23.817432+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -360388,7 +360388,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-16T10:21:36.725609+10:00",
+        "last_updated": "2026-12-17T09:57:33.219301+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -406225,7 +406225,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "",
+        "description": "CRASH 2 cars TARRO M1 Pacific Motorway is closed southbound just past New England Highway on-ramp",
         "advice": null,
         "information": null,
         "road_summary": {
@@ -406235,7 +406235,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-17T09:15:34.581862+10:00",
+        "last_updated": "2026-12-17T09:57:28.182087+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -407484,7 +407484,7 @@
       }
     }
   ],
-  "published": "2026-12-17T09:51:49.1478149+10:00",
+  "published": "2026-12-17T09:57:35.0531219+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
