@@ -394625,7 +394625,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
+          "direction": "Southbound",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -394648,7 +394648,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-18T07:12:28.895405+10:00",
+        "last_updated": "2026-12-18T07:45:26.297998+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -394904,7 +394904,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-18T07:12:30.211319+10:00",
+        "last_updated": "2026-12-18T07:42:37.286313+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -395167,7 +395167,7 @@
       }
     }
   ],
-  "published": "2026-12-18T07:38:21.3678717+10:00",
+  "published": "2026-12-18T07:45:28.0087497+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
