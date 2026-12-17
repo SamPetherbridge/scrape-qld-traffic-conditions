@@ -316047,9 +316047,9 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "All lanes affected",
-          "delay": "Delays expected"
+          "impact_type": "Closures",
+          "impact_subtype": "Road closed to through traffic",
+          "delay": "Long delays expected"
         },
         "duration": {
           "start": "2026-11-24T08:00:00+10:00",
@@ -316068,7 +316068,7 @@
           "local_government_area": "Longreach Regional",
           "district": "Central West"
         },
-        "last_updated": "2026-12-18T00:15:06.022124+10:00",
+        "last_updated": "2026-12-18T08:41:31.348322+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -393797,7 +393797,7 @@
       }
     }
   ],
-  "published": "2026-12-18T08:38:23.5161613+10:00",
+  "published": "2026-12-18T08:41:34.673893+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
