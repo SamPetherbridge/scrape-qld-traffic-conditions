@@ -379971,11 +379971,11 @@
         "event_subtype": "Stationary vehicle",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
-          "towards": null,
+          "direction": "Northbound",
+          "towards": "Daveson",
           "impact_type": "Lanes affected",
           "impact_subtype": "Lane or lanes reduced",
-          "delay": "Delays expected"
+          "delay": "No delays expected"
         },
         "duration": {
           "start": "2026-12-18T20:26:00+10:00",
@@ -379994,7 +379994,7 @@
           "local_government_area": "Cassowary Coast Regional",
           "district": "Far North"
         },
-        "last_updated": "2026-12-18T20:26:48.143279+10:00",
+        "last_updated": "2026-12-18T21:27:10.658864+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -380257,7 +380257,7 @@
       }
     }
   ],
-  "published": "2026-12-18T21:24:45.2052619+10:00",
+  "published": "2026-12-18T21:27:12.466119+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
