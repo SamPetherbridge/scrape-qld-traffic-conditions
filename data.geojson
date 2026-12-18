@@ -379700,7 +379700,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-19T03:18:39.124128+10:00",
+        "last_updated": "2026-12-19T04:15:39.651301+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -379754,7 +379754,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "",
+        "description": "CRASH Truck BOOLAMBAYTE Pacific Highway approximately 4km north of The Lakes Way",
         "advice": null,
         "information": null,
         "road_summary": {
@@ -379764,7 +379764,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-19T04:06:36.425977+10:00",
+        "last_updated": "2026-12-19T04:21:39.562344+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -379835,7 +379835,7 @@
       }
     }
   ],
-  "published": "2026-12-19T04:06:39.1637959+10:00",
+  "published": "2026-12-19T04:21:41.4998545+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
