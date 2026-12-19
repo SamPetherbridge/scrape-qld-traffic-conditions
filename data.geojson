@@ -380170,7 +380170,7 @@
         "image": null,
         "event_type": "Hazard",
         "event_subtype": "Signal fault",
-        "event_due_to": "Lights blacked out",
+        "event_due_to": "Power outage",
         "impact": {
           "direction": "All directions",
           "towards": null,
@@ -380195,14 +380195,14 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-20T01:37:20.928094+10:00",
+        "last_updated": "2026-12-20T02:00:05.943998+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-20T01:37:22.9461716+10:00",
+  "published": "2026-12-20T02:00:07.5510312+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
