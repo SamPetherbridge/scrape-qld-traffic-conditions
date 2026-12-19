@@ -380104,10 +380104,10 @@
         "event_subtype": "Multi-vehicle",
         "event_due_to": null,
         "impact": {
-          "direction": "Unknown",
+          "direction": "All directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "All lanes blocked",
           "delay": null
         },
         "duration": {
@@ -380116,9 +380116,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
+        "event_priority": "High",
         "description": "In the vicinity of Holmes street",
-        "advice": "Proceed with caution",
+        "advice": "Emergency services are on scene/en-route",
         "information": null,
         "road_summary": {
           "road_name": "Peak Downs Highway",
@@ -380127,7 +380127,7 @@
           "local_government_area": "Mackay Regional",
           "district": "Mackay/Whitsunday"
         },
-        "last_updated": "2026-12-20T08:04:14.677317+10:00",
+        "last_updated": "2026-12-20T08:48:42.971233+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -380518,7 +380518,7 @@
       }
     }
   ],
-  "published": "2026-12-20T08:42:31.4483074+10:00",
+  "published": "2026-12-20T08:48:44.5582461+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
