@@ -179270,9 +179270,9 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Road restricted",
-          "impact_subtype": "Restricted to four wheel drive vehicles only",
-          "delay": "Delays expected"
+          "impact_type": "Closures",
+          "impact_subtype": "Road closed to all traffic",
+          "delay": null
         },
         "duration": {
           "start": "2026-10-24T10:51:00+10:00",
@@ -179280,7 +179280,7 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
+        "event_priority": "Medium",
         "description": "Isisford to Emmet Wahroongha Rd",
         "advice": "Do not drive in flood waters",
         "information": null,
@@ -179291,7 +179291,7 @@
           "local_government_area": "Longreach Regional",
           "district": "Central West"
         },
-        "last_updated": "2026-12-19T06:11:03.85399+10:00",
+        "last_updated": "2026-12-19T14:15:37.565933+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -182488,9 +182488,9 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Road restricted",
-          "impact_subtype": "Restricted to four wheel drive vehicles only",
-          "delay": "Delays expected"
+          "impact_type": "Closures",
+          "impact_subtype": "Road closed to all traffic",
+          "delay": null
         },
         "duration": {
           "start": "2026-10-26T09:11:00+10:00",
@@ -182498,7 +182498,7 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
+        "event_priority": "Medium",
         "description": "Isisford to Blackall (to Barcaldine Council Boundary)",
         "advice": "Do not drive in flood waters",
         "information": null,
@@ -182509,7 +182509,7 @@
           "local_government_area": "Longreach Regional",
           "district": "Central West"
         },
-        "last_updated": "2026-12-19T06:21:41.047136+10:00",
+        "last_updated": "2026-12-19T14:19:07.314911+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -381603,7 +381603,7 @@
       }
     }
   ],
-  "published": "2026-12-19T14:09:16.9139508+10:00",
+  "published": "2026-12-19T14:19:09.3891754+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
