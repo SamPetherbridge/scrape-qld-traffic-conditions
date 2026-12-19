@@ -2969,7 +2969,7 @@
           "local_government_area": "Scenic Rim Regional",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-18T04:44:30.021727+10:00",
+        "last_updated": "2026-12-20T04:44:29.52841+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -5387,7 +5387,7 @@
           "local_government_area": "Scenic Rim Regional",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-18T04:44:30.837428+10:00",
+        "last_updated": "2026-12-20T04:44:29.317076+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -179587,7 +179587,7 @@
           "local_government_area": "Goondiwindi Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-19T16:36:39.378166+10:00",
+        "last_updated": "2026-12-20T04:36:38.846571+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -309161,7 +309161,7 @@
           "local_government_area": "Longreach Regional",
           "district": "Central West"
         },
-        "last_updated": "2026-12-19T16:36:32.416297+10:00",
+        "last_updated": "2026-12-20T04:36:32.025677+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -380255,14 +380255,14 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-20T04:27:44.161663+10:00",
+        "last_updated": "2026-12-20T04:45:39.923496+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-20T04:27:46.2387478+10:00",
+  "published": "2026-12-20T04:45:41.4998987+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
