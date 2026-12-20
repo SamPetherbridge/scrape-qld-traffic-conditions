@@ -379580,8 +379580,8 @@
         "impact": {
           "direction": "Northbound",
           "towards": "Aeroglen",
-          "impact_type": "No blockage",
-          "impact_subtype": null,
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": null
         },
         "duration": {
@@ -379590,7 +379590,7 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
+        "event_priority": "Medium",
         "description": "Near Charles Street",
         "advice": "Proceed with caution",
         "information": null,
@@ -379601,7 +379601,7 @@
           "local_government_area": "Cairns Regional",
           "district": "Far North"
         },
-        "last_updated": "2026-12-20T20:29:50.155049+10:00",
+        "last_updated": "2026-12-20T20:38:27.367088+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -379665,14 +379665,14 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-20T20:33:55.416674+10:00",
+        "last_updated": "2026-12-20T20:39:49.460901+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-20T20:33:56.9589649+10:00",
+  "published": "2026-12-20T20:39:51.7671401+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
