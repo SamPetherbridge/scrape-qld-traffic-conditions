@@ -73723,8 +73723,8 @@
           "local_government_area": "Rockhampton Regional",
           "district": "Fitzroy"
         },
-        "last_updated": "2026-12-17T14:28:02.08471+10:00",
-        "next_inspection": null,
+        "last_updated": "2026-12-21T08:18:02.034437+10:00",
+        "next_inspection": "2027-11-01T08:17:00+10:00",
         "web_link": null,
         "alert_message": null
       }
@@ -76869,8 +76869,8 @@
           "local_government_area": "Rockhampton Regional",
           "district": "Fitzroy"
         },
-        "last_updated": "2026-12-17T14:12:02.662269+10:00",
-        "next_inspection": null,
+        "last_updated": "2026-12-21T08:18:05.637108+10:00",
+        "next_inspection": "2027-11-01T08:16:00+10:00",
         "web_link": null,
         "alert_message": null
       }
@@ -379464,7 +379464,7 @@
       }
     }
   ],
-  "published": "2026-12-21T08:11:19.9673835+10:00",
+  "published": "2026-12-21T08:18:07.2036551+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
