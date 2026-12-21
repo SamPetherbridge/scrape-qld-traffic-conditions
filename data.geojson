@@ -12120,7 +12120,7 @@
           "local_government_area": "Carpentaria Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:34.401407+10:00",
+        "last_updated": "2026-12-22T03:44:34.707283+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -138001,7 +138001,7 @@
           "local_government_area": "Barcaldine Regional / Flinders Shire",
           "district": "Central West / North West"
         },
-        "last_updated": "2026-12-21T15:44:42.338495+10:00",
+        "last_updated": "2026-12-22T03:44:42.786019+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -151031,7 +151031,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:20.1784+10:00",
+        "last_updated": "2026-12-22T03:44:20.038059+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -154413,7 +154413,7 @@
           "local_government_area": "Mount Isa City",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:42.955841+10:00",
+        "last_updated": "2026-12-22T03:44:42.068014+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -240081,7 +240081,7 @@
           "local_government_area": "Richmond Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:41.364586+10:00",
+        "last_updated": "2026-12-22T03:44:40.979794+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -285454,7 +285454,7 @@
           "local_government_area": "Cloncurry Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:22.767158+10:00",
+        "last_updated": "2026-12-22T03:44:21.556667+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -355771,7 +355771,7 @@
           "local_government_area": "Burke Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-21T15:44:41.828287+10:00",
+        "last_updated": "2026-12-22T03:44:40.527213+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -374957,7 +374957,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-22T03:27:39.705813+10:00",
+        "last_updated": "2026-12-22T03:45:39.716756+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -375220,7 +375220,7 @@
       }
     }
   ],
-  "published": "2026-12-22T03:36:34.466328+10:00",
+  "published": "2026-12-22T03:45:41.3376213+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
