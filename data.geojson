@@ -374947,7 +374947,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "CRASH Multiple vehicles COWAN M1 Pacific Motorway between Hawkesbury River Bridge and Pacific Highway off-ramp",
+        "description": "CHANGED TRAFFIC CONDITIONS due to an earlier car crash COWAN M1 Pacific Motorway between Hawkesbury River Bridge and Pac",
         "advice": null,
         "information": null,
         "road_summary": {
@@ -374957,7 +374957,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-22T03:09:39.526116+10:00",
+        "last_updated": "2026-12-22T03:27:39.705813+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -375213,14 +375213,14 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-22T03:12:23.723268+10:00",
+        "last_updated": "2026-12-22T03:30:23.561722+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-22T03:12:25.6011944+10:00",
+  "published": "2026-12-22T03:30:25.2675836+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
