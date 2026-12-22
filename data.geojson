@@ -315875,7 +315875,7 @@
           "local_government_area": "Flinders Shire",
           "district": "North West"
         },
-        "last_updated": "2026-12-22T15:49:39.609963+10:00",
+        "last_updated": "2026-12-22T17:39:59.151417+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -372670,7 +372670,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-22T06:45:00+10:00",
+          "start": "2026-12-22T07:30:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -372686,7 +372686,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-22T16:50:02.497659+10:00",
+        "last_updated": "2026-12-22T17:40:01.589368+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -378116,7 +378116,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-22T16:45:42.321631+10:00",
+        "last_updated": "2026-12-22T17:39:39.276976+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -378757,7 +378757,7 @@
       }
     }
   ],
-  "published": "2026-12-22T17:31:13.1827214+10:00",
+  "published": "2026-12-22T17:40:03.67549+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
