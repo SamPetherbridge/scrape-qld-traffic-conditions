@@ -353650,7 +353650,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-21T03:33:50.908707+10:00",
+        "last_updated": "2026-12-24T05:21:58.639126+10:00",
         "next_inspection": null,
         "web_link": "https://www.yoursay-projects.tmr.qld.gov.au/logan-and-gold-coast-faster-rail/beenleighroadkuraby",
         "alert_message": null
@@ -356720,7 +356720,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T10:30:00+10:00",
+          "start": "2026-12-23T19:10:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -356736,7 +356736,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-23T20:50:03.373509+10:00",
+        "last_updated": "2026-12-24T05:20:01.561863+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -373146,7 +373146,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-24T04:29:55.726887+10:00",
+        "last_updated": "2026-12-24T05:21:49.092723+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -376703,8 +376703,8 @@
         "impact": {
           "direction": "All directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "impact_type": "Closures",
+          "impact_subtype": "Road closed to all traffic",
           "delay": "Delays expected"
         },
         "duration": {
@@ -376713,9 +376713,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
+        "event_priority": "High",
         "description": "Near Lower Don rd ",
-        "advice": "Proceed with caution",
+        "advice": "Diversions are in place",
         "information": null,
         "road_summary": {
           "road_name": "Bruce Highway",
@@ -376724,7 +376724,7 @@
           "local_government_area": "Whitsunday Regional",
           "district": "Mackay/Whitsunday"
         },
-        "last_updated": "2026-12-24T03:51:15.470616+10:00",
+        "last_updated": "2026-12-24T05:23:26.308853+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -377051,7 +377051,7 @@
       }
     }
   ],
-  "published": "2026-12-24T05:15:04.4799567+10:00",
+  "published": "2026-12-24T05:23:28.6332527+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
