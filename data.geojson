@@ -68880,17 +68880,6 @@
           "recurrences": [
             {
               "event_id": 827150,
-              "description": "Monday to Friday, 6 AM to 6 PM",
-              "impact": {
-                "direction": "All directions",
-                "towards": null,
-                "impact_type": "Lanes affected",
-                "impact_subtype": "Lane or lanes reduced",
-                "delay": null
-              }
-            },
-            {
-              "event_id": 827150,
               "description": "Monday to Friday, 9 AM to 2:30 PM",
               "impact": {
                 "direction": "Eastbound",
@@ -68898,6 +68887,17 @@
                 "impact_type": "Closures",
                 "impact_subtype": "Partial lane closures",
                 "delay": "No delays expected"
+              }
+            },
+            {
+              "event_id": 827150,
+              "description": "Monday to Friday, 6 AM to 6 PM",
+              "impact": {
+                "direction": "All directions",
+                "towards": null,
+                "impact_type": "Lanes affected",
+                "impact_subtype": "Lane or lanes reduced",
+                "delay": null
               }
             }
           ]
@@ -75107,7 +75107,7 @@
           "recurrences": [
             {
               "event_id": 832877,
-              "description": "Sunday to Thursday, 6 PM to 6 AM",
+              "description": "Monday to Friday, 6 AM to 6 PM",
               "impact": {
                 "direction": "All directions",
                 "towards": null,
@@ -75118,7 +75118,7 @@
             },
             {
               "event_id": 832877,
-              "description": "Monday to Friday, 6 AM to 6 PM",
+              "description": "Sunday to Thursday, 6 PM to 6 AM",
               "impact": {
                 "direction": "All directions",
                 "towards": null,
@@ -350973,7 +350973,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-18T21:09:47.934047+10:00",
+        "last_updated": "2026-12-23T21:09:46.353471+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -351402,7 +351402,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-18T21:09:51.031486+10:00",
+        "last_updated": "2026-12-23T21:09:50.509787+10:00",
         "next_inspection": null,
         "web_link": "https://www.wildlandsfestival.com.au/qld/landing",
         "alert_message": null
@@ -375328,7 +375328,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T04:20:00+10:00",
+          "start": "2026-12-23T10:55:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -375344,7 +375344,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-23T14:30:02.772086+10:00",
+        "last_updated": "2026-12-23T21:10:01.337627+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -378577,7 +378577,7 @@
       }
     }
   ],
-  "published": "2026-12-23T21:09:35.0646625+10:00",
+  "published": "2026-12-23T21:10:04.3451291+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
