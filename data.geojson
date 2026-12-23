@@ -372318,7 +372318,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T19:30:00+10:00",
+          "start": "2026-12-23T21:20:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -372334,7 +372334,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-24T05:45:01.678901+10:00",
+        "last_updated": "2026-12-24T07:35:01.633891+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -375282,7 +375282,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T08:45:00+10:00",
+          "start": "2026-12-23T21:20:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -375298,7 +375298,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-23T18:55:02.093034+10:00",
+        "last_updated": "2026-12-24T07:35:03.156098+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -375810,7 +375810,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-24T06:18:39.399905+10:00",
+        "last_updated": "2026-12-24T07:36:39.346209+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -376647,7 +376647,7 @@
       }
     }
   ],
-  "published": "2026-12-24T07:33:34.4649393+10:00",
+  "published": "2026-12-24T07:36:40.8406523+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
