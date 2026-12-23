@@ -244054,8 +244054,8 @@
           "local_government_area": "Lockyer Valley Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-21T07:02:06.422863+10:00",
-        "next_inspection": "2027-11-01T07:01:00+10:00",
+        "last_updated": "2026-12-24T07:12:04.92219+10:00",
+        "next_inspection": "2027-05-01T07:11:00+10:00",
         "web_link": null,
         "alert_message": null
       }
@@ -252940,8 +252940,8 @@
           "local_government_area": "Lockyer Valley Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-21T07:04:08.74505+10:00",
-        "next_inspection": null,
+        "last_updated": "2026-12-24T07:12:08.429026+10:00",
+        "next_inspection": "2027-05-01T07:10:00+10:00",
         "web_link": null,
         "alert_message": null
       }
@@ -350627,7 +350627,7 @@
           "local_government_area": "Gladstone Regional",
           "district": "Fitzroy"
         },
-        "last_updated": "2026-12-19T07:15:15.021407+10:00",
+        "last_updated": "2026-12-24T07:13:00.221506+10:00",
         "next_inspection": "2027-03-06T10:22:00+10:00",
         "web_link": null,
         "alert_message": null
@@ -375554,7 +375554,7 @@
           "local_government_area": "Maranoa Regional",
           "district": "South West"
         },
-        "last_updated": "2026-12-23T22:19:02.145374+10:00",
+        "last_updated": "2026-12-24T07:13:15.779031+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -376775,7 +376775,7 @@
       }
     }
   ],
-  "published": "2026-12-24T07:05:03.3621634+10:00",
+  "published": "2026-12-24T07:13:19.4300175+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
