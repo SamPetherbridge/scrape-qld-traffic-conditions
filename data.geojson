@@ -357268,7 +357268,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T07:00:00+10:00",
+          "start": "2026-12-23T18:45:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -357284,7 +357284,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-23T17:15:01.907243+10:00",
+        "last_updated": "2026-12-24T05:15:01.295346+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -377051,7 +377051,7 @@
       }
     }
   ],
-  "published": "2026-12-24T05:05:02.8333543+10:00",
+  "published": "2026-12-24T05:15:04.4799567+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
