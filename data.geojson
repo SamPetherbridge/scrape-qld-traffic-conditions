@@ -176713,7 +176713,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:30:49.229792+10:00",
+        "last_updated": "2026-12-23T20:30:48.783629+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -180935,7 +180935,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:30:57.818581+10:00",
+        "last_updated": "2026-12-23T20:30:56.415934+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -184149,7 +184149,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:13.956598+10:00",
+        "last_updated": "2026-12-23T20:31:12.532384+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -187569,7 +187569,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:22.325266+10:00",
+        "last_updated": "2026-12-23T20:31:21.91701+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -193547,7 +193547,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:29.884826+10:00",
+        "last_updated": "2026-12-23T20:31:28.528526+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -195321,7 +195321,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:45.615153+10:00",
+        "last_updated": "2026-12-23T20:31:45.093334+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -198911,7 +198911,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:51.499332+10:00",
+        "last_updated": "2026-12-23T20:31:51.02464+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -201021,7 +201021,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:31:57.621098+10:00",
+        "last_updated": "2026-12-23T20:31:57.112997+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -201775,7 +201775,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:32:03.261324+10:00",
+        "last_updated": "2026-12-23T20:32:02.881048+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -207787,7 +207787,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:32:08.461807+10:00",
+        "last_updated": "2026-12-23T20:32:08.142867+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -208561,7 +208561,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:32:14.251906+10:00",
+        "last_updated": "2026-12-23T20:32:13.732818+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -213167,7 +213167,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:32:20.363257+10:00",
+        "last_updated": "2026-12-23T20:32:19.963637+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -214937,7 +214937,7 @@
           "local_government_area": "Winton Shire",
           "district": "Central West"
         },
-        "last_updated": "2026-12-23T08:32:28.080095+10:00",
+        "last_updated": "2026-12-23T20:32:27.559738+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -373912,7 +373912,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-23T03:55:00+10:00",
+          "start": "2026-12-23T10:15:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -373928,7 +373928,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-23T14:05:01.300655+10:00",
+        "last_updated": "2026-12-23T20:35:01.195901+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -378321,7 +378321,7 @@
       }
     }
   ],
-  "published": "2026-12-23T20:25:03.9402296+10:00",
+  "published": "2026-12-23T20:35:03.5182872+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
