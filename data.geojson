@@ -352386,7 +352386,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-24T06:30:00+10:00",
+          "start": "2026-12-24T18:00:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -352402,7 +352402,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-24T16:45:01.325116+10:00",
+        "last_updated": "2026-12-25T04:20:06.277624+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -370990,7 +370990,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-24T06:30:00+10:00",
+          "start": "2026-12-24T18:00:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -371006,7 +371006,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-24T16:50:01.537168+10:00",
+        "last_updated": "2026-12-25T04:20:01.455225+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -371602,7 +371602,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-24T06:30:00+10:00",
+          "start": "2026-12-24T18:00:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -371618,7 +371618,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-24T16:50:03.808673+10:00",
+        "last_updated": "2026-12-25T04:20:03.524953+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -372186,7 +372186,7 @@
           "delay": "Long delays expected"
         },
         "duration": {
-          "start": "2026-12-24T06:30:00+10:00",
+          "start": "2026-12-24T18:00:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
@@ -372202,7 +372202,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-24T16:50:02.65204+10:00",
+        "last_updated": "2026-12-25T04:20:02.46873+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -394238,7 +394238,7 @@
       }
     }
   ],
-  "published": "2026-12-25T04:09:34.1918616+10:00",
+  "published": "2026-12-25T04:20:10.64174+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
