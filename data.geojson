@@ -393545,7 +393545,7 @@
           "direction": "Both directions",
           "towards": null,
           "impact_type": "Lanes blocked",
-          "impact_subtype": "All lanes blocked",
+          "impact_subtype": "Lane or lanes blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -393554,9 +393554,9 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "High",
+        "event_priority": "Medium",
         "description": "West of Crawford's Lookout",
-        "advice": "Use alternative route",
+        "advice": "Allow extra travel time",
         "information": null,
         "road_summary": {
           "road_name": "Palmerston Highway",
@@ -393565,14 +393565,14 @@
           "local_government_area": "Cassowary Coast Regional",
           "district": "Far North"
         },
-        "last_updated": "2026-12-25T20:44:14.59009+10:00",
+        "last_updated": "2026-12-25T21:10:35.739866+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-25T21:03:28.2348629+10:00",
+  "published": "2026-12-25T21:10:37.6123669+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
