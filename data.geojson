@@ -393610,7 +393610,7 @@
           "towards": null,
           "impact_type": "Closures",
           "impact_subtype": "Road closed to all traffic",
-          "delay": "Delays expected"
+          "delay": "Long delays expected"
         },
         "duration": {
           "start": "2026-12-26T20:25:00+10:00",
@@ -393619,8 +393619,8 @@
           "recurrences": null
         },
         "event_priority": "High",
-        "description": "Saltwater creek",
-        "advice": "Proceed with caution",
+        "description": "Near Toomulla Beach Road",
+        "advice": "Avoid the area",
         "information": null,
         "road_summary": {
           "road_name": "Bruce Highway",
@@ -393629,7 +393629,7 @@
           "local_government_area": "Townsville City",
           "district": "Northern"
         },
-        "last_updated": "2026-12-26T21:28:31.745459+10:00",
+        "last_updated": "2026-12-26T21:39:55.610936+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -394020,7 +394020,7 @@
       }
     }
   ],
-  "published": "2026-12-26T21:36:28.848729+10:00",
+  "published": "2026-12-26T21:39:58.1180102+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
