@@ -393800,8 +393800,8 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "All lanes blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -393810,7 +393810,7 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
+        "event_priority": "High",
         "description": "Saltwater creek",
         "advice": "Proceed with caution",
         "information": null,
@@ -393821,7 +393821,7 @@
           "local_government_area": "Townsville City",
           "district": "Northern"
         },
-        "last_updated": "2026-12-26T20:26:25.759217+10:00",
+        "last_updated": "2026-12-26T20:48:57.088577+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -393956,7 +393956,7 @@
       }
     }
   ],
-  "published": "2026-12-26T20:39:42.9138329+10:00",
+  "published": "2026-12-26T20:48:59.0271722+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
