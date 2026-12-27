@@ -393165,13 +393165,13 @@
           "delay": "No delays expected"
         },
         "duration": {
-          "start": "2026-12-27T06:57:00+10:00",
+          "start": "2026-12-28T06:57:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
         },
         "event_priority": "High",
-        "description": "prior to Pumicesyone Road",
+        "description": "prior to Pumicestone Road",
         "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
@@ -393181,7 +393181,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-27T06:58:31.622947+10:00",
+        "last_updated": "2026-12-27T11:00:07.264552+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -395812,7 +395812,7 @@
       }
     }
   ],
-  "published": "2026-12-27T10:54:31.3181203+10:00",
+  "published": "2026-12-27T11:00:09.9840404+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
