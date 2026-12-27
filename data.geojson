@@ -394279,7 +394279,7 @@
           "local_government_area": "Gold Coast City",
           "district": "South Coast"
         },
-        "last_updated": "2026-12-27T10:44:29.979329+10:00",
+        "last_updated": "2026-12-27T14:43:00.113088+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -395263,7 +395263,7 @@
           "direction": "Inbound",
           "towards": "Milton",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "Two lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -395283,14 +395283,14 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-27T14:39:26.80319+10:00",
+        "last_updated": "2026-12-27T14:53:51.845939+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-27T14:39:28.614905+10:00",
+  "published": "2026-12-27T14:53:53.5307751+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
