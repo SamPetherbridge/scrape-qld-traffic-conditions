@@ -395263,7 +395263,7 @@
           "direction": "Inbound",
           "towards": "Brisbane CBD",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "Two lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": "No delays expected"
         },
         "duration": {
@@ -395283,7 +395283,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-27T11:52:14.361223+10:00",
+        "last_updated": "2026-12-27T13:35:09.049353+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -395965,7 +395965,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-27T13:24:23.570362+10:00",
+        "last_updated": "2026-12-27T13:36:38.671098+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -396100,7 +396100,7 @@
       }
     }
   ],
-  "published": "2026-12-27T13:30:27.4767428+10:00",
+  "published": "2026-12-27T13:36:40.838245+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
