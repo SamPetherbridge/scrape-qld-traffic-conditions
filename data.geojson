@@ -393252,7 +393252,7 @@
         },
         "event_priority": "High",
         "description": "Between McCutcheon Road and Spanos Road",
-        "advice": "Proceed with caution",
+        "advice": "Use alternative route",
         "information": "Northbound diversion via Silkwood Japoon Road",
         "road_summary": {
           "road_name": "Bruce Highway",
@@ -393261,7 +393261,7 @@
           "local_government_area": "Cassowary Coast Regional",
           "district": "Far North"
         },
-        "last_updated": "2026-12-27T19:11:31.890564+10:00",
+        "last_updated": "2026-12-27T19:49:18.173873+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": "Motorists are advised to seek alternative route "
@@ -393460,7 +393460,7 @@
       }
     }
   ],
-  "published": "2026-12-27T19:39:40.6618659+10:00",
+  "published": "2026-12-27T19:49:20.2383191+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
