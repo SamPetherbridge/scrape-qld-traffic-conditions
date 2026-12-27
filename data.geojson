@@ -395263,7 +395263,7 @@
           "direction": "Inbound",
           "towards": "Milton",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "One lane blocked",
+          "impact_subtype": "Two lanes blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -395283,14 +395283,14 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-27T14:36:10.646477+10:00",
+        "last_updated": "2026-12-27T14:39:26.80319+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-27T14:36:36.4897442+10:00",
+  "published": "2026-12-27T14:39:28.614905+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
