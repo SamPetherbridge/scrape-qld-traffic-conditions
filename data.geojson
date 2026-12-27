@@ -393030,8 +393030,8 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
-        "description": "energex outage which may impact traffic signal in surrounding suburbs",
+        "event_priority": "Medium",
+        "description": "may impact traffic signals in surrounding suburbs",
         "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
@@ -393041,9 +393041,9 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-28T05:17:54.077078+10:00",
+        "last_updated": "2026-12-28T05:40:05.463057+10:00",
         "next_inspection": null,
-        "web_link": null,
+        "web_link": "https://www.energex.com.au/outages/outage-finder/emergency-outages-text-view/?suburb=SUNNYBANK",
         "alert_message": null
       }
     },
@@ -393176,7 +393176,7 @@
       }
     }
   ],
-  "published": "2026-12-28T05:36:35.900608+10:00",
+  "published": "2026-12-28T05:40:08.3729128+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
