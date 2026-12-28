@@ -355010,7 +355010,7 @@
           "local_government_area": "South Burnett Regional",
           "district": "Wide Bay/Burnett"
         },
-        "last_updated": "2026-12-28T16:46:18.338588+10:00",
+        "last_updated": "2026-12-28T18:23:21.519336+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -369996,7 +369996,7 @@
           "local_government_area": "Fraser Coast Regional",
           "district": "Wide Bay/Burnett"
         },
-        "last_updated": "2026-12-28T16:46:19.313523+10:00",
+        "last_updated": "2026-12-28T18:23:22.402521+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -371724,7 +371724,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-28T16:46:21.165386+10:00",
+        "last_updated": "2026-12-28T18:23:24.118239+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -392043,7 +392043,7 @@
           "local_government_area": "Moreton Bay Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-28T16:46:20.324529+10:00",
+        "last_updated": "2026-12-28T18:23:23.269287+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -392461,7 +392461,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-28T16:46:22.354483+10:00",
+        "last_updated": "2026-12-28T18:23:27.039823+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -392525,7 +392525,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-28T16:46:25.024815+10:00",
+        "last_updated": "2026-12-28T18:23:28.722112+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -392886,10 +392886,10 @@
         "event_subtype": "Single vehicle",
         "event_due_to": null,
         "impact": {
-          "direction": "All directions",
-          "towards": null,
-          "impact_type": "N/A",
-          "impact_subtype": null,
+          "direction": "Eastbound",
+          "towards": "Bli Bli",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -392909,7 +392909,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-28T17:49:16.206522+10:00",
+        "last_updated": "2026-12-28T18:28:34.400494+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -393236,7 +393236,7 @@
       }
     }
   ],
-  "published": "2026-12-28T18:22:29.8137995+10:00",
+  "published": "2026-12-28T18:28:36.5582345+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
