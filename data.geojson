@@ -349477,24 +349477,6 @@
         "coordinates": [
           [
             [
-              153.0334778,
-              -27.4520462
-            ],
-            [
-              153.0337,
-              -27.45183
-            ],
-            [
-              153.03374,
-              -27.45179
-            ],
-            [
-              153.0339181,
-              -27.451613
-            ]
-          ],
-          [
-            [
               153.0331809,
               -27.4508933
             ],
@@ -349509,6 +349491,58 @@
             [
               153.0338972,
               -27.4515221
+            ]
+          ],
+          [
+            [
+              153.0333705,
+              -27.4520495
+            ],
+            [
+              153.03304,
+              -27.45181
+            ],
+            [
+              153.03282,
+              -27.45165
+            ],
+            [
+              153.03267,
+              -27.45154
+            ],
+            [
+              153.03249,
+              -27.45138
+            ],
+            [
+              153.03243,
+              -27.45132
+            ],
+            [
+              153.0324,
+              -27.45129
+            ],
+            [
+              153.0323934,
+              -27.4512759
+            ]
+          ],
+          [
+            [
+              153.0334778,
+              -27.4520462
+            ],
+            [
+              153.0337,
+              -27.45183
+            ],
+            [
+              153.03374,
+              -27.45179
+            ],
+            [
+              153.0339181,
+              -27.451613
             ]
           ],
           [
@@ -349575,40 +349609,6 @@
             [
               153.0343672,
               -27.4502639
-            ]
-          ],
-          [
-            [
-              153.0333705,
-              -27.4520495
-            ],
-            [
-              153.03304,
-              -27.45181
-            ],
-            [
-              153.03282,
-              -27.45165
-            ],
-            [
-              153.03267,
-              -27.45154
-            ],
-            [
-              153.03249,
-              -27.45138
-            ],
-            [
-              153.03243,
-              -27.45132
-            ],
-            [
-              153.0324,
-              -27.45129
-            ],
-            [
-              153.0323934,
-              -27.4512759
             ]
           ]
         ]
@@ -351208,6 +351208,13 @@
         },
         "geometries": [
           {
+            "type": "Point",
+            "coordinates": [
+              148.169816991,
+              -28.589343566
+            ]
+          },
+          {
             "type": "LineString",
             "coordinates": [
               [
@@ -351285,10 +351292,88 @@
             ]
           },
           {
-            "type": "Point",
+            "type": "LineString",
             "coordinates": [
-              148.102965764,
-              -28.601302425
+              [
+                148.069057069,
+                -28.607968853
+              ],
+              [
+                148.0678291,
+                -28.6080155
+              ],
+              [
+                148.0670214,
+                -28.6080378
+              ],
+              [
+                148.0666229,
+                -28.6080727
+              ],
+              [
+                148.066373,
+                -28.6081045
+              ],
+              [
+                148.0645113,
+                -28.6084893
+              ],
+              [
+                148.064178,
+                -28.6085529
+              ],
+              [
+                148.0637434,
+                -28.6086292
+              ],
+              [
+                148.0631892,
+                -28.6086865
+              ],
+              [
+                148.062577,
+                -28.6087246
+              ],
+              [
+                148.0598641,
+                -28.6087882
+              ],
+              [
+                148.0578357,
+                -28.608855
+              ],
+              [
+                148.0572417,
+                -28.6088582
+              ],
+              [
+                148.0565841,
+                -28.6088339
+              ],
+              [
+                148.0561478,
+                -28.6087659
+              ],
+              [
+                148.0557421,
+                -28.6086674
+              ],
+              [
+                148.0525147,
+                -28.6077368
+              ],
+              [
+                148.0516988,
+                -28.6074885
+              ],
+              [
+                148.032760672,
+                -28.611019142
+              ],
+              [
+                148.01858611,
+                -28.619235063
+              ]
             ]
           },
           {
@@ -351420,93 +351505,8 @@
           {
             "type": "Point",
             "coordinates": [
-              148.169816991,
-              -28.589343566
-            ]
-          },
-          {
-            "type": "LineString",
-            "coordinates": [
-              [
-                148.069057069,
-                -28.607968853
-              ],
-              [
-                148.0678291,
-                -28.6080155
-              ],
-              [
-                148.0670214,
-                -28.6080378
-              ],
-              [
-                148.0666229,
-                -28.6080727
-              ],
-              [
-                148.066373,
-                -28.6081045
-              ],
-              [
-                148.0645113,
-                -28.6084893
-              ],
-              [
-                148.064178,
-                -28.6085529
-              ],
-              [
-                148.0637434,
-                -28.6086292
-              ],
-              [
-                148.0631892,
-                -28.6086865
-              ],
-              [
-                148.062577,
-                -28.6087246
-              ],
-              [
-                148.0598641,
-                -28.6087882
-              ],
-              [
-                148.0578357,
-                -28.608855
-              ],
-              [
-                148.0572417,
-                -28.6088582
-              ],
-              [
-                148.0565841,
-                -28.6088339
-              ],
-              [
-                148.0561478,
-                -28.6087659
-              ],
-              [
-                148.0557421,
-                -28.6086674
-              ],
-              [
-                148.0525147,
-                -28.6077368
-              ],
-              [
-                148.0516988,
-                -28.6074885
-              ],
-              [
-                148.032760672,
-                -28.611019142
-              ],
-              [
-                148.01858611,
-                -28.619235063
-              ]
+              148.102965764,
+              -28.601302425
             ]
           },
           {
@@ -351566,13 +351566,88 @@
             "type": "LineString",
             "coordinates": [
               [
-                147.948336701,
-                -28.626343554
+                148.102513753,
+                -28.601379247
               ],
               [
-                147.8254219,
-                -28.6690968
+                148.1009506,
+                -28.6015565
+              ],
+              [
+                148.1007086,
+                -28.6015522
+              ],
+              [
+                148.1003671,
+                -28.6015513
+              ],
+              [
+                148.1001159,
+                -28.6015478
+              ],
+              [
+                148.0998245,
+                -28.6015478
+              ],
+              [
+                148.0992022,
+                -28.6015782
+              ],
+              [
+                148.0984811,
+                -28.6016692
+              ],
+              [
+                148.0958141,
+                -28.6022156
+              ],
+              [
+                148.0937545,
+                -28.6026883
+              ],
+              [
+                148.0885282,
+                -28.604009
+              ],
+              [
+                148.0881066,
+                -28.6040847
+              ],
+              [
+                148.085908,
+                -28.6046348
+              ],
+              [
+                148.084069826,
+                -28.605079495
+              ],
+              [
+                148.084014,
+                -28.605093
+              ],
+              [
+                148.0817715,
+                -28.6056222
+              ],
+              [
+                148.0785967,
+                -28.6063854
+              ],
+              [
+                148.0756007,
+                -28.607129
+              ],
+              [
+                148.0741869,
+                -28.6074933
               ]
+            ]
+          },
+          {
+            "type": "Point",
+            "coordinates": [
+              147.8204392,
+              -28.669706663
             ]
           },
           {
@@ -351736,6 +351811,19 @@
             "type": "LineString",
             "coordinates": [
               [
+                147.948336701,
+                -28.626343554
+              ],
+              [
+                147.8254219,
+                -28.6690968
+              ]
+            ]
+          },
+          {
+            "type": "LineString",
+            "coordinates": [
+              [
                 147.661273896,
                 -28.767507671
               ],
@@ -351782,94 +351870,6 @@
               [
                 147.645839052,
                 -28.802093074
-              ]
-            ]
-          },
-          {
-            "type": "Point",
-            "coordinates": [
-              147.8204392,
-              -28.669706663
-            ]
-          },
-          {
-            "type": "LineString",
-            "coordinates": [
-              [
-                148.102513753,
-                -28.601379247
-              ],
-              [
-                148.1009506,
-                -28.6015565
-              ],
-              [
-                148.1007086,
-                -28.6015522
-              ],
-              [
-                148.1003671,
-                -28.6015513
-              ],
-              [
-                148.1001159,
-                -28.6015478
-              ],
-              [
-                148.0998245,
-                -28.6015478
-              ],
-              [
-                148.0992022,
-                -28.6015782
-              ],
-              [
-                148.0984811,
-                -28.6016692
-              ],
-              [
-                148.0958141,
-                -28.6022156
-              ],
-              [
-                148.0937545,
-                -28.6026883
-              ],
-              [
-                148.0885282,
-                -28.604009
-              ],
-              [
-                148.0881066,
-                -28.6040847
-              ],
-              [
-                148.085908,
-                -28.6046348
-              ],
-              [
-                148.084069826,
-                -28.605079495
-              ],
-              [
-                148.084014,
-                -28.605093
-              ],
-              [
-                148.0817715,
-                -28.6056222
-              ],
-              [
-                148.0785967,
-                -28.6063854
-              ],
-              [
-                148.0756007,
-                -28.607129
-              ],
-              [
-                148.0741869,
-                -28.6074933
               ]
             ]
           }
@@ -354209,16 +354209,6 @@
         "coordinates": [
           [
             [
-              151.9574438,
-              -27.5629612
-            ],
-            [
-              151.957496,
-              -27.5629687
-            ]
-          ],
-          [
-            [
               151.9580076,
               -27.5593832
             ],
@@ -354371,6 +354361,16 @@
             [
               151.9580073,
               -27.5593832
+            ]
+          ],
+          [
+            [
+              151.9574438,
+              -27.5629612
+            ],
+            [
+              151.957496,
+              -27.5629687
             ]
           ]
         ]
@@ -354529,42 +354529,32 @@
         "coordinates": [
           [
             [
-              153.0361655,
-              -27.4845891
+              153.0359647,
+              -27.4864861
             ],
             [
-              153.03652,
-              -27.48462
+              153.03596,
+              -27.48634
             ],
             [
-              153.03776,
-              -27.4848
+              153.03596,
+              -27.48629
             ],
             [
-              153.0386,
-              -27.48494
+              153.03593,
+              -27.48562
             ],
             [
-              153.03985,
-              -27.48514
+              153.03592,
+              -27.48544
             ],
             [
-              153.0400029,
-              -27.485159
-            ]
-          ],
-          [
-            [
-              153.0398256,
-              -27.4870772
+              153.03591,
+              -27.48528
             ],
             [
-              153.03984,
-              -27.48702
-            ],
-            [
-              153.0401505,
-              -27.4852903
+              153.035892,
+              -27.4847258
             ]
           ],
           [
@@ -354611,32 +354601,42 @@
           ],
           [
             [
-              153.0359647,
-              -27.4864861
+              153.0398256,
+              -27.4870772
             ],
             [
-              153.03596,
-              -27.48634
+              153.03984,
+              -27.48702
             ],
             [
-              153.03596,
-              -27.48629
+              153.0401505,
+              -27.4852903
+            ]
+          ],
+          [
+            [
+              153.0361655,
+              -27.4845891
             ],
             [
-              153.03593,
-              -27.48562
+              153.03652,
+              -27.48462
             ],
             [
-              153.03592,
-              -27.48544
+              153.03776,
+              -27.4848
             ],
             [
-              153.03591,
-              -27.48528
+              153.0386,
+              -27.48494
             ],
             [
-              153.035892,
-              -27.4847258
+              153.03985,
+              -27.48514
+            ],
+            [
+              153.0400029,
+              -27.485159
             ]
           ]
         ]
@@ -360571,20 +360571,6 @@
           }
         },
         "coordinates": [
-          [
-            [
-              144.1007493,
-              -18.5164824
-            ],
-            [
-              144.10041,
-              -18.51608
-            ],
-            [
-              144.100295,
-              -18.51584
-            ]
-          ],
           [
             [
               144.1002954,
@@ -367013,6 +366999,20 @@
             [
               144.0476395,
               -18.1985568
+            ]
+          ],
+          [
+            [
+              144.1007493,
+              -18.5164824
+            ],
+            [
+              144.10041,
+              -18.51608
+            ],
+            [
+              144.100295,
+              -18.51584
             ]
           ]
         ]
@@ -396446,8 +396446,8 @@
         "impact": {
           "direction": "Northbound",
           "towards": "Brisbane City",
-          "impact_type": "No blockage",
-          "impact_subtype": null,
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": "No delays expected"
         },
         "duration": {
@@ -396456,8 +396456,8 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Low",
-        "description": "Prior to Progress Road Exit in left shoulder",
+        "event_priority": "Medium",
+        "description": "Prior to Progress Road Exit in left shoulder and left lane",
         "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
@@ -396467,71 +396467,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-28T14:03:57.060792+10:00",
-        "next_inspection": null,
-        "web_link": null,
-        "alert_message": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "MultiPoint",
-        "crs": {
-          "type": "name",
-          "properties": {
-            "name": "EPSG:7844"
-          }
-        },
-        "coordinates": [
-          [
-            151.169834285,
-            -33.886045245
-          ]
-        ]
-      },
-      "properties": {
-        "id": 851727,
-        "area_alert": false,
-        "status": "Published",
-        "published": null,
-        "source": {
-          "source_name": "TfNSW",
-          "source_id": "299450.0",
-          "account": null,
-          "provided_by": "Transport for NSW",
-          "provided_by_url": "http://www.livetraffic.com"
-        },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/851727",
-        "image": null,
-        "event_type": "Hazard",
-        "event_subtype": "Adverse driving conditions",
-        "event_due_to": null,
-        "impact": {
-          "direction": "Northbound",
-          "towards": "",
-          "impact_type": "N/A",
-          "impact_subtype": null,
-          "delay": null
-        },
-        "duration": {
-          "start": "2026-12-28T14:06:45+10:00",
-          "end": null,
-          "active_days": null,
-          "recurrences": null
-        },
-        "event_priority": "Low",
-        "description": "",
-        "advice": null,
-        "information": null,
-        "road_summary": {
-          "road_name": "Johnston Street",
-          "locality": "Annandale",
-          "postcode": "2038",
-          "local_government_area": "Nsw",
-          "district": "NSW"
-        },
-        "last_updated": "2026-12-28T14:09:44.158631+10:00",
+        "last_updated": "2026-12-28T14:24:28.615658+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -396677,13 +396613,13 @@
         },
         "coordinates": [
           [
-            153.0432768,
-            -26.7729322
+            153.1613069,
+            -27.6526558
           ]
         ]
       },
       "properties": {
-        "id": 851730,
+        "id": 851731,
         "area_alert": false,
         "status": "Published",
         "published": null,
@@ -396694,43 +396630,107 @@
           "provided_by": "Department of Transport and Main Roads",
           "provided_by_url": "https://qldtraffic.qld.gov.au"
         },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/851730",
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/851731",
         "image": null,
         "event_type": "Hazard",
-        "event_subtype": "Debris on road",
-        "event_due_to": "Spill",
+        "event_subtype": "Stationary vehicle",
+        "event_due_to": null,
         "impact": {
-          "direction": "Northbound",
-          "towards": "Nambour",
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
-          "delay": null
+          "direction": "Southbound",
+          "towards": "Gold Coast",
+          "impact_type": "No blockage",
+          "impact_subtype": null,
+          "delay": "No delays expected"
         },
         "duration": {
-          "start": "2026-12-28T14:15:00+10:00",
+          "start": "2026-12-28T14:16:00+10:00",
           "end": null,
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
-        "description": "After Caloundra Road",
+        "event_priority": "Low",
+        "description": "Prior to Bryants Road Exit 28 in left shoulder",
         "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
-          "road_name": "Bruce Highway",
-          "locality": "Glenview",
-          "postcode": "4553",
-          "local_government_area": "Sunshine Coast Regional",
-          "district": "North Coast"
+          "road_name": "Pacific Motorway",
+          "locality": "Shailer Park",
+          "postcode": "4128",
+          "local_government_area": "Logan City",
+          "district": "South Coast"
         },
-        "last_updated": "2026-12-28T14:15:55.301465+10:00",
+        "last_updated": "2026-12-28T14:18:26.154217+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            151.206381093,
+            -33.863391001
+          ]
+        ]
+      },
+      "properties": {
+        "id": 851732,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "TfNSW",
+          "source_id": "299452",
+          "account": null,
+          "provided_by": "Transport for NSW",
+          "provided_by_url": "http://www.livetraffic.com"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/851732",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Adverse driving conditions",
+        "event_due_to": null,
+        "impact": {
+          "direction": "Eastbound",
+          "towards": "",
+          "impact_type": "N/A",
+          "impact_subtype": null,
+          "delay": null
+        },
+        "duration": {
+          "start": "2026-12-28T14:24:19+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Low",
+        "description": "",
+        "advice": null,
+        "information": null,
+        "road_summary": {
+          "road_name": "Grosvenor Street",
+          "locality": "Sydney",
+          "postcode": "2000",
+          "local_government_area": "Nsw",
+          "district": "NSW"
+        },
+        "last_updated": "2026-12-28T14:27:44.242854+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2026-12-28T14:16:02.3062092+10:00",
+  "published": "2026-12-28T14:27:45.830597+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
