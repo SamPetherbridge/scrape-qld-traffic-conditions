@@ -390500,7 +390500,7 @@
         },
         "event_priority": "Low",
         "description": "Left shoulder before Miles Platting Road.",
-        "advice": "Reduced speed limit (80km/h)",
+        "advice": "Reduced speed limit (60km/h)",
         "information": null,
         "road_summary": {
           "road_name": "Pacific Motorway",
@@ -390509,7 +390509,7 @@
           "local_government_area": "Brisbane City",
           "district": "Metropolitan"
         },
-        "last_updated": "2026-12-30T02:48:29.495885+10:00",
+        "last_updated": "2026-12-30T03:51:48.568972+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -390850,7 +390850,7 @@
       }
     }
   ],
-  "published": "2026-12-30T03:30:45.4118097+10:00",
+  "published": "2026-12-30T03:51:50.735996+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
