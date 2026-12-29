@@ -390423,7 +390423,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-30T06:00:35.028355+10:00",
+        "last_updated": "2026-12-30T07:33:23.864078+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -390487,7 +390487,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-30T06:12:38.446549+10:00",
+        "last_updated": "2026-12-30T07:33:31.654917+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -390615,7 +390615,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-30T07:09:39.582875+10:00",
+        "last_updated": "2026-12-30T07:33:27.453063+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -390848,7 +390848,7 @@
         "event_subtype": "Adverse driving conditions",
         "event_due_to": null,
         "impact": {
-          "direction": "Both directions",
+          "direction": "Northbound",
           "towards": "",
           "impact_type": "N/A",
           "impact_subtype": null,
@@ -390861,7 +390861,7 @@
           "recurrences": null
         },
         "event_priority": "Low",
-        "description": "HAZARD Car on fire DAWES POINT Bradfield Highway on Sydney Harbour Bridge",
+        "description": "CHANGED TRAFFIC CONDITIONS due to an earlier car fire DAWES POINT Bradfield Highway on Sydney Harbour Bridge",
         "advice": null,
         "information": null,
         "road_summary": {
@@ -390871,7 +390871,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-30T07:12:26.060167+10:00",
+        "last_updated": "2026-12-30T07:30:25.087593+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -391070,7 +391070,7 @@
       }
     }
   ],
-  "published": "2026-12-30T07:20:13.6174569+10:00",
+  "published": "2026-12-30T07:33:33.6214206+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
