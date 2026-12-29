@@ -390962,9 +390962,73 @@
         "web_link": null,
         "alert_message": null
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            153.1136419,
+            -27.6676992
+          ]
+        ]
+      },
+      "properties": {
+        "id": 851972,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "EPS",
+          "source_id": null,
+          "account": null,
+          "provided_by": "Transurban",
+          "provided_by_url": "https://brisbanenetwork.linkt.com.au/roadworks-and-alerts/"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/851972",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Debris on road",
+        "event_due_to": null,
+        "impact": {
+          "direction": "Eastbound",
+          "towards": "Meadowbrook",
+          "impact_type": "Lanes affected",
+          "impact_subtype": "Lane or lanes reduced",
+          "delay": "No delays expected"
+        },
+        "duration": {
+          "start": "2026-12-30T05:41:00+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Medium",
+        "description": null,
+        "advice": "Proceed with caution",
+        "information": null,
+        "road_summary": {
+          "road_name": "Logan Motorway",
+          "locality": "Kingston",
+          "postcode": "4114",
+          "local_government_area": "Logan City",
+          "district": "South Coast"
+        },
+        "last_updated": "2026-12-30T05:43:34.534708+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
     }
   ],
-  "published": "2026-12-30T05:28:18.3530669+10:00",
+  "published": "2026-12-30T05:43:37.2326682+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
