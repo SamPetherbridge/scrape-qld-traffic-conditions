@@ -390661,7 +390661,7 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2026-12-31T11:57:39.103895+10:00",
+        "last_updated": "2026-12-31T12:33:26.841377+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -391482,9 +391482,9 @@
         "impact": {
           "direction": "Northbound",
           "towards": "Glass House Mountains",
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
-          "delay": "Delays expected"
+          "impact_type": "No blockage",
+          "impact_subtype": null,
+          "delay": "No delays expected"
         },
         "duration": {
           "start": "2026-12-31T12:19:00+10:00",
@@ -391492,7 +391492,7 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
+        "event_priority": "Low",
         "description": "Car on fire just after Johnston Road",
         "advice": "Emergency services are on scene/en-route",
         "information": null,
@@ -391503,7 +391503,7 @@
           "local_government_area": "Sunshine Coast Regional",
           "district": "North Coast"
         },
-        "last_updated": "2026-12-31T12:20:39.891235+10:00",
+        "last_updated": "2026-12-31T12:35:33.96345+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -391702,7 +391702,7 @@
       }
     }
   ],
-  "published": "2026-12-31T12:27:30.3075095+10:00",
+  "published": "2026-12-31T12:35:35.7349641+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
