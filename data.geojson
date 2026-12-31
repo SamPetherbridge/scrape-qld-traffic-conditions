@@ -407710,8 +407710,8 @@
         "impact": {
           "direction": "Westbound",
           "towards": "Toowoomba",
-          "impact_type": "Closures",
-          "impact_subtype": "Road closed to all traffic",
+          "impact_type": "Lanes affected",
+          "impact_subtype": "Lane or lanes reduced",
           "delay": "Delays expected"
         },
         "duration": {
@@ -407722,7 +407722,7 @@
         },
         "event_priority": "High",
         "description": "Adjacent to Old Toll Bar Road",
-        "advice": "Use alternative route",
+        "advice": "Proceed with caution",
         "information": null,
         "road_summary": {
           "road_name": "Toowoomba Connection Road",
@@ -407731,7 +407731,7 @@
           "local_government_area": "Toowoomba Regional",
           "district": "Darling Downs"
         },
-        "last_updated": "2026-12-31T17:21:48.92118+10:00",
+        "last_updated": "2026-12-31T17:24:54.667288+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": "Motorists should avoid the area and seek alternative route"
@@ -407866,7 +407866,7 @@
       }
     }
   ],
-  "published": "2026-12-31T17:21:50.7962502+10:00",
+  "published": "2026-12-31T17:24:57.1001958+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
