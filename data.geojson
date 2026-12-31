@@ -406669,8 +406669,8 @@
         "impact": {
           "direction": "Both directions",
           "towards": null,
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
+          "impact_type": "Lanes blocked",
+          "impact_subtype": "All lanes blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -406679,10 +406679,10 @@
           "active_days": null,
           "recurrences": null
         },
-        "event_priority": "Medium",
+        "event_priority": "High",
         "description": "Near Springfield Parkway",
-        "advice": "Allow extra travel time",
-        "information": null,
+        "advice": "Use alternative route",
+        "information": "Diversion at Springfield Parkway exits",
         "road_summary": {
           "road_name": "Centenary Motorway",
           "locality": "Springfield Lakes",
@@ -406690,7 +406690,7 @@
           "local_government_area": "Ipswich City",
           "district": "Metropolitan"
         },
-        "last_updated": "2027-01-01T01:08:30.104043+10:00",
+        "last_updated": "2027-01-01T02:50:59.167978+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -408305,7 +408305,7 @@
       }
     }
   ],
-  "published": "2027-01-01T02:48:25.5711749+10:00",
+  "published": "2027-01-01T02:51:01.467909+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
