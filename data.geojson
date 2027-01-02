@@ -401749,7 +401749,7 @@
           "direction": "Northbound",
           "towards": "Brisbane City",
           "impact_type": "Lanes blocked",
-          "impact_subtype": "Lane or lanes blocked",
+          "impact_subtype": "One lane blocked",
           "delay": "Delays expected"
         },
         "duration": {
@@ -401759,7 +401759,7 @@
           "recurrences": null
         },
         "event_priority": "Medium",
-        "description": "Prior to Watland Street Overpass in right shoulder, right lane and left lane after Watland Street ",
+        "description": "After Watland Street Overpass in left lane",
         "advice": "Allow extra travel time",
         "information": null,
         "road_summary": {
@@ -401769,7 +401769,7 @@
           "local_government_area": "Logan City",
           "district": "South Coast"
         },
-        "last_updated": "2027-01-02T18:46:53.331184+10:00",
+        "last_updated": "2027-01-02T19:01:25.917079+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
@@ -401968,7 +401968,7 @@
       }
     }
   ],
-  "published": "2027-01-02T18:56:24.1205233+10:00",
+  "published": "2027-01-02T19:01:28.0321497+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
