@@ -401715,70 +401715,6 @@
         },
         "coordinates": [
           [
-            153.1832316,
-            -27.685341
-          ]
-        ]
-      },
-      "properties": {
-        "id": 852568,
-        "area_alert": false,
-        "status": "Published",
-        "published": null,
-        "source": {
-          "source_name": "EPS",
-          "source_id": null,
-          "account": null,
-          "provided_by": "Transurban",
-          "provided_by_url": "https://brisbanenetwork.linkt.com.au/roadworks-and-alerts/"
-        },
-        "url": "https://api.qldtraffic.qld.gov.au/v2/events/852568",
-        "image": null,
-        "event_type": "Hazard",
-        "event_subtype": "Stationary vehicle",
-        "event_due_to": null,
-        "impact": {
-          "direction": "Westbound",
-          "towards": "Drews Rd",
-          "impact_type": "Lanes affected",
-          "impact_subtype": "Lane or lanes reduced",
-          "delay": "No delays expected"
-        },
-        "duration": {
-          "start": "2027-01-02T21:40:00+10:00",
-          "end": null,
-          "active_days": null,
-          "recurrences": null
-        },
-        "event_priority": "High",
-        "description": null,
-        "advice": "Proceed with caution",
-        "information": null,
-        "road_summary": {
-          "road_name": "Logan Motorway",
-          "locality": "Loganholme",
-          "postcode": "4129",
-          "local_government_area": "Logan City",
-          "district": "South Coast"
-        },
-        "last_updated": "2027-01-02T21:42:38.948228+10:00",
-        "next_inspection": null,
-        "web_link": null,
-        "alert_message": null
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "MultiPoint",
-        "crs": {
-          "type": "name",
-          "properties": {
-            "name": "EPSG:7844"
-          }
-        },
-        "coordinates": [
-          [
             153.0389988,
             -27.5047281
           ]
@@ -401889,14 +401825,78 @@
           "local_government_area": "Nsw",
           "district": "NSW"
         },
-        "last_updated": "2027-01-02T22:00:46.680147+10:00",
+        "last_updated": "2027-01-02T22:12:38.603601+10:00",
+        "next_inspection": null,
+        "web_link": null,
+        "alert_message": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPoint",
+        "crs": {
+          "type": "name",
+          "properties": {
+            "name": "EPSG:7844"
+          }
+        },
+        "coordinates": [
+          [
+            150.951998025,
+            -33.745304976
+          ]
+        ]
+      },
+      "properties": {
+        "id": 852571,
+        "area_alert": false,
+        "status": "Published",
+        "published": null,
+        "source": {
+          "source_name": "TfNSW",
+          "source_id": "299773",
+          "account": null,
+          "provided_by": "Transport for NSW",
+          "provided_by_url": "http://www.livetraffic.com"
+        },
+        "url": "https://api.qldtraffic.qld.gov.au/v2/events/852571",
+        "image": null,
+        "event_type": "Hazard",
+        "event_subtype": "Adverse driving conditions",
+        "event_due_to": null,
+        "impact": {
+          "direction": "All directions",
+          "towards": "",
+          "impact_type": "N/A",
+          "impact_subtype": null,
+          "delay": null
+        },
+        "duration": {
+          "start": "2027-01-02T22:11:22+10:00",
+          "end": null,
+          "active_days": null,
+          "recurrences": null
+        },
+        "event_priority": "Low",
+        "description": "",
+        "advice": null,
+        "information": null,
+        "road_summary": {
+          "road_name": "Norbrik Drive",
+          "locality": "Bella Vista",
+          "postcode": "2153",
+          "local_government_area": "Nsw",
+          "district": "NSW"
+        },
+        "last_updated": "2027-01-02T22:12:39.98375+10:00",
         "next_inspection": null,
         "web_link": null,
         "alert_message": null
       }
     }
   ],
-  "published": "2027-01-02T22:00:48.5071168+10:00",
+  "published": "2027-01-02T22:12:44.1993655+10:00",
   "rights": {
     "owner": "As per the respective provided_by details contained in the feed: Department of Transport and Main Roads, Transport for NSW, or the respective Local Government Authority.",
     "disclaimer": "The State of Queensland makes no statements, representations or warranties about the accuracy, currency, reliability or completeness of the information contained in this feed.",
